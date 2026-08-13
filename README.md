@@ -1,3 +1,5 @@
+
+
 # 📊 Caniuse MCP
 
 [![npm version](https://img.shields.io/npm/v/caniuse-mcp.svg)](https://www.npmjs.com/package/caniuse-mcp)
@@ -151,7 +153,7 @@ Look up the compatibility of web features across different browsers using data f
 ## browserslist-compatibility-check
 Check web feature compatibility against your browserslist configuration.
 
-## list-tools  
+## list_tools
 List all available tools and their descriptions
 ```
 
